@@ -1,0 +1,1 @@
+HEALTH: 200 OK; POST /joke: 200 OK with valid X-Webhook-Token.
